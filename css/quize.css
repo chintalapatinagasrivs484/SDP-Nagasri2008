@@ -1,0 +1,16 @@
+body{
+    background:url('../images/back.jpg');
+    background-size: cover;
+}
+h1{
+    text-align: center;
+  padding-top: 300px;
+}
+button{
+  background-color: pink;
+  cursor: pointer;
+  
+}
+button:hover{
+  background-color: aqua;
+}

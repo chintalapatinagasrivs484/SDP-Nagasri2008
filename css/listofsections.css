@@ -1,0 +1,55 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:url('../images/back.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    color:#080808;
+}
+h2{
+    margin-top: 20px;
+    font-family: 600;
+    color:rgba(56, 148, 209);
+}
+.grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fill,minmax(260px,1fr));
+    gap:18px;
+    padding:20px;
+}
+.card{
+     background-color:rgba(56, 148, 209, 0.2);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(15, 128, 185, 0.849);
+    transition:0.2s ease;
+    cursor:pointer;
+}
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.18);
+}
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+button{
+    background-color: rgb(140, 190, 239);
+    cursor:pointer;
+    padding:6px;
+    border-radius: 10px;
+     text-decoration-line: none;
+}
+button:hover{
+    background-color: rgb(51, 188, 246);
+}
+input{
+    width:1450px;
+    height:40px;
+    background-color: white;
+    box-shadow: rgb(13, 117, 236);
+}
+b{
+    columns: pink;
+}

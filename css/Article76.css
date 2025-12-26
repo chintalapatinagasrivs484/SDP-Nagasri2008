@@ -1,0 +1,28 @@
+body,html{
+    background-image: url('../images/back.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+}
+h2{
+    color:rgb(5, 78, 87);
+}
+li{
+    color: rgb(32, 121, 143);
+}
+button{
+    background-color: rgb(140, 190, 239);
+    cursor:pointer;
+    padding:6px;
+    border-radius: 10px;
+     text-decoration-line: none;
+}
+button:hover{
+    background-color: rgb(51, 188, 246);
+}
+.container{
+    margin-left:22rem;
+    border-radius: 16px;
+    width:600px;
+    box-shadow: 0 8px 20px rgba(6, 6, 6, 0.2);
+}

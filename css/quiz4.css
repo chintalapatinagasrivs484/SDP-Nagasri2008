@@ -1,0 +1,28 @@
+body{
+     text-align: center;
+    background:url('../images/OI.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+button{
+    background-color: blueviolet;
+    cursor:pointer;
+}
+button:hover{
+    background-color: bisque;
+}
+.input-box{
+    padding-bottom: 200px;
+    padding-top: 200px;
+}
+input{
+    width:300px;
+}
+li{
+    gap: 6px;
+    text-align: center;
+}
+footer{
+    text-align: center;
+    
+}
